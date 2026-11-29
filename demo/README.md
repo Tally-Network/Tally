@@ -27,14 +27,14 @@ Runs against Stellar **testnet** using the deployment in [`deployment.testnet.js
 ## Last verified run
 
 <!-- round:last-run -->
-2026-11-23, OpenZeppelin v0.9.0 deployment, from `main` at `b9c3703` (`pnpm evidence:refresh`, which runs this demo and published `evidence/round-015`). The figures are recorded in [`evidence/round-015/run.json`](../evidence/round-015/run.json):
+2026-11-29, OpenZeppelin v0.9.0 deployment, from `main` at `914347b` (`pnpm evidence:refresh`, which runs this demo and published `evidence/round-016`). The figures are recorded in [`evidence/round-016/run.json`](../evidence/round-016/run.json):
 
 ```
-resolved from chain: 5 lanes, window [5885436, 5885447]
+resolved from chain: 5 lanes, window [5987798, 5987813]
 transfers from declared lanes (all time) : 17
 inside the declared window               : 16
 excluded by the window                   : 1  <- the pre-round transfer
-proof     16224B in 3152ms, spans 5 sender accounts
+proof     16224B in 5603ms, spans 5 sender accounts
 donor total = 3160   expected 3160   MATCH
 === ROUND VERIFIED ===
 ```
