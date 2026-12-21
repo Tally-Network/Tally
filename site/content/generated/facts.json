@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:30:50.660Z",
+  "generatedAt": "2026-12-21T13:28:07.112Z",
   "network": "testnet",
   "openZeppelin": "stellar-contracts v0.9.0 @ df602b613fbc4ae1e98ff62ba3caef671a370f65",
   "contracts": {
@@ -176,152 +176,152 @@
     }
   },
   "round": {
-    "dir": "round-019",
-    "published": "2026-12-16",
+    "dir": "round-020",
+    "published": "2026-12-21",
     "round_id": "030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dc",
-    "funder": "GC7SDBTK63CRX7H3QQIF6Z5ZEPYMUPX4TVH4DZOUNZ3TM5FITTQDLIY4",
+    "funder": "GCGKEZPA632XOIO5WSZLH2OV5RTWIJCHBMXDZVBQORL42QF2L3LN6A5H",
     "registry": "CDWIXFBOR5DB4UVQXYL3VY7OQZNUAWAVEPSKKTNH3R5XI6CJ2IS7BK7W",
     "network": "Stellar testnet",
-    "published_at_ledger": 6272198,
+    "published_at_ledger": 6367204,
     "retention_window_ledgers": 120960,
-    "verifiable_until_ledger": 6393158,
+    "verifiable_until_ledger": 6488164,
     "note": "Soroban RPC retains a rolling window of events. Past verifiable_until_ledger this round is no longer verifiable from RPC alone — `tally verify` detects that and says so rather than reporting an empty transfer set. Re-run `pnpm evidence:refresh` to republish.",
     "run": {
       "note": "Figures from the `pnpm demo` run that produced this round, parsed from its output.",
-      "date": "2026-12-16",
-      "commit": "e998458",
-      "openedAt": 6272185,
-      "closedAt": 6272195,
+      "date": "2026-12-21",
+      "commit": "7fa0b2d",
+      "openedAt": 6367185,
+      "closedAt": 6367201,
       "lanes": 5,
       "allTime": 17,
       "inWindow": 16,
       "excluded": 1,
       "proofBytes": 16224,
-      "proofMs": 3115,
+      "proofMs": 5487,
       "senders": 5,
       "donorTotal": 3160,
       "expectedTotal": 3160
     },
     "vkBytes": 1760,
     "chain": {
-      "openedAt": 6272185,
-      "closedAt": 6272195,
+      "openedAt": 6367185,
+      "closedAt": 6367201,
       "lanes": 5,
       "transfers": [
         {
-          "from": "GAHXAU245IFHNNN2KZYPHK5FOXYPYPMYOOSWI6ID2YISA55I2R5AHK2Z",
-          "to": "GBJHRNONYILLKZEK7DB7S5FDV62C6XOK3THCF5RECYWWR76H4DL4V4JQ",
-          "ledger": 6272187,
-          "txHash": "21ec740c21472a21ce2a30652da824c6e303b3e8de3b074c11e5cacc3353f34d",
-          "vTilde": "1174f5a3639bd3a8c85a058d99b630e56ce010ea83a52ed426580042b3529c40"
+          "from": "GBFZA75GKBDQWQB5ZUDWT56MOSPKW2KDHJOLZVP3BKQFUUZDGYHIAZIK",
+          "to": "GBEDISI5CEHJNCPMZ7JISRDSOZROU7PTID2ADAJVIK555ZW4L7OR3QQW",
+          "ledger": 6367189,
+          "txHash": "11241411e477e8b119ee39359299e89f106f3270d766d4819d87a07fbee543b6",
+          "vTilde": "264bd54c64a43cdbba69bfd153432db2662bd56aeced0626473c69bf3c3f9a69"
         },
         {
-          "from": "GCO35ELBKIAABDOSR4RMMKUV7DJ6ZHBXADOKXSJDRXPN4A5AAX56YBVC",
-          "to": "GAJ3WCWLKSRDZUDAJD3CMH6KHP3CFRWLV5LWMMOMGKBKRJQQTFA437CS",
-          "ledger": 6272188,
-          "txHash": "a8c8f0c8bf971282e5da642f40ac2c738908a25be9355f8f0474125d7abf1de6",
-          "vTilde": "2cd4b305b5a128ab876ced5ebaa6021def3aa7aae485dada5799ee38b4f3ec59"
+          "from": "GBQHW5DXAVITVMAP3ZJ43M7WJXHYDGRY7WJTM4EN4MG5OJNDZNVE47XR",
+          "to": "GANSLLIU244SOKGXOC3EIJIZ5ZIX4MVDND7ZLXL2TBOUAUXIXLC47YSD",
+          "ledger": 6367189,
+          "txHash": "5e83840d3755d0a301c188e6e7b76f6f8b7885853bb2a1f980a1ee850435e5fe",
+          "vTilde": "161f7be146e525512f7a4091e4dde13265339a3bddd81c287f887912d579312d"
         },
         {
-          "from": "GBLHVXCTNNFKYL3ID5AX72D4AEZNVTT47ZUO5SXI74HWBFQ4F3RUDXM7",
-          "to": "GAPPVKYSRX56WM5VBJTNZK4Q27GXPQ6MS5ULQIJD6YELPNJTWLPC3NOS",
-          "ledger": 6272188,
-          "txHash": "5caf3a11a5fd7cc275c0d9775eff9e477bdcce91068c751191cf2e0181ad4596",
-          "vTilde": "048922969689a6c524f40ed36dde3260b07aa8662391f1866838077814bc116c"
+          "from": "GB5XUSLH6UAGZQZM7W22KNDQO7354XHGXGGVOLTOUKOJMWZN574NITK6",
+          "to": "GAM3Y25WMTGHZTGTRAVTATLHHZRF7DP4HJKNWAWJURZ2SU3WLRITUNXN",
+          "ledger": 6367189,
+          "txHash": "d240dac0b523884a815647b13cfc08b307c0f2fc9f6924b5d051364360f8fba4",
+          "vTilde": "165102dbfd8a73577907a5975d8aadce54b431985426bec1437f0b986e5ae51e"
         },
         {
-          "from": "GDLCAMALAZT5GYXSP2Y5NP2XGWDOVFOGYGOUKN3ISVWP7SS6Y4SU5DSC",
-          "to": "GCRALQDDA2XY7O4P4IFIWC2XKU2PAM6C5EIE2LNGE4PBDG6LOVPX7BUV",
-          "ledger": 6272188,
-          "txHash": "cad189af2d47917b2ba7da87cc0037b7e7d6414dc4e2746f1261bff5f48ee55a",
-          "vTilde": "224c796de5d0d417eaab1704a953a614aafb29c9e226357f5c51d4e4555cd5f1"
+          "from": "GDQFTFHFZ2EWXHC25XAXCTLAWVKXD3RQR3KFAVTUQNLSETMCGS3Y3GV7",
+          "to": "GAG46XZSTCMUPTUN72VB2U3KVNVAN6IDNOSYWPHWPQZ265HUOIC6EJGN",
+          "ledger": 6367189,
+          "txHash": "d6d6741fb04f1f83753073e7d4999c088e4fd2c38e9ce432b57cd16cd6c7078b",
+          "vTilde": "18e5fff5dc26b27e6526c606b983ed0bef4abced952449626e21510428ed3124"
         },
         {
-          "from": "GBMXQYCYCMDG2TNSJLBLGX3B7LPLYES534I4I6THWF7ETGEC2ZRKIPHE",
-          "to": "GD2L2UQ3XNO2WFURGHFWP3OXWPN5WQAL3NOGF37TIJGCGAXXWXXQ4IWB",
-          "ledger": 6272188,
-          "txHash": "85176da79e9c1e1b5eba0e885283ce58e51e093da195fc6fd8ecc89925ec7130",
-          "vTilde": "105813d7f71e09edff0ab03df907e99450972ce95b9b9c993b09aee69d269096"
+          "from": "GBWBCCWL472O35NBEMFXROPFLULWRNB5FRT4W4ASY3ZM5OGCJ65GCHVU",
+          "to": "GCE6QHJHGBURM75I4XNWA2O4ZLMWSLMFTR4HXWJZGAHSHLX3UYPCZOKC",
+          "ledger": 6367189,
+          "txHash": "bb2868bfb349f7303b7f425ea470d1f236c75feb1555080bd6f187ddcf3d19fc",
+          "vTilde": "2971c2be1fe43fff7ac61e1151df59e0609cb0828f2a231e7806327eb316a2f3"
         },
         {
-          "from": "GAHXAU245IFHNNN2KZYPHK5FOXYPYPMYOOSWI6ID2YISA55I2R5AHK2Z",
-          "to": "GAKTM23WRRQIF33FOKDCF4NWTYHSCBGGVLD5BIJMUPHHW7DM4ZGALWC7",
-          "ledger": 6272189,
-          "txHash": "b8811dfa6ef1efbd89f382007d0c862ae02c69c1af2d7c6ee9adbe74467edb5e",
-          "vTilde": "0386c31de4861aed61cda1c55e89915961d968340e2359499bd668e2d66f31fd"
+          "from": "GBQHW5DXAVITVMAP3ZJ43M7WJXHYDGRY7WJTM4EN4MG5OJNDZNVE47XR",
+          "to": "GAPNBCNOKAFCGWVINZJNPYWD2LZUZN4T5OHKHD7PWC6DFKWBQF2AYFAA",
+          "ledger": 6367194,
+          "txHash": "1200a1dd3c4e360bfc3684457e1663162acbc0b0350dbc7fabcecce9bfeb3e22",
+          "vTilde": "0481cca7fa9f7d655f24c00277a2be235005b660d4956bfd53cc6c46f3c254d1"
         },
         {
-          "from": "GCO35ELBKIAABDOSR4RMMKUV7DJ6ZHBXADOKXSJDRXPN4A5AAX56YBVC",
-          "to": "GBXYNP6BQM4KW6DICM44EV3PJWQUYTYGZRO7QHXKLNEWT5HG2RRP4TQ6",
-          "ledger": 6272191,
-          "txHash": "4904494c0ff6b936e9de66d7c49d9b2a99c968dfc826dff5397ab32e114ea3da",
-          "vTilde": "11fb6cdd8908b45cc4b73cc4ba07521dee203cbce1104de58047afae0eaed855"
+          "from": "GBWBCCWL472O35NBEMFXROPFLULWRNB5FRT4W4ASY3ZM5OGCJ65GCHVU",
+          "to": "GB4Q3LX75U6APEOBDRUNEGROFXPWI27FKKIXT4H4SFZ7YHEO5LOIZDAT",
+          "ledger": 6367194,
+          "txHash": "e46f0fa6b064560dd237606a1f01d4405481c05aa7e1072aac082544ab58d34b",
+          "vTilde": "086f0af7efc90da4d6b67a5c91f60eb9ae40ccacb595e228a662bf954b83168c"
         },
         {
-          "from": "GDLCAMALAZT5GYXSP2Y5NP2XGWDOVFOGYGOUKN3ISVWP7SS6Y4SU5DSC",
-          "to": "GBJWTQXWIYSODRGEWACSKBRGYJ2FCFIEWAJZIIRIH2XMBIOM3T3THBR4",
-          "ledger": 6272191,
-          "txHash": "ae1b288a29519ef8b95f2b998e4f58e5d2851cfb6b75201e36ca116984756e39",
-          "vTilde": "05de0349b4119dfddef2c72d2564c0e9228137cd1fb130011dc1aa189a24ab3f"
+          "from": "GBFZA75GKBDQWQB5ZUDWT56MOSPKW2KDHJOLZVP3BKQFUUZDGYHIAZIK",
+          "to": "GCUM47HDLI6XAGDO2ENX3NZBJZHLL3NULVHHHWVH42HYT7A4AUOFHANC",
+          "ledger": 6367194,
+          "txHash": "b813f852a6e94be40c9b4e27d60bba87709e1bfab8ad433ff9b7c7549ae8a38e",
+          "vTilde": "03a665d98684ef1e71e469aa0c92b71a518a481462250d97cbfb9cf586797892"
         },
         {
-          "from": "GBLHVXCTNNFKYL3ID5AX72D4AEZNVTT47ZUO5SXI74HWBFQ4F3RUDXM7",
-          "to": "GDHJTQ4UQX4SLXVWCHUIY6IINWMPS7ABQA67PUQYY6C3FS3BFRMISM4Q",
-          "ledger": 6272191,
-          "txHash": "1efc01a026bae481ae3cb6aefde8a666e552deff48954949247e505b836bc673",
-          "vTilde": "25f24cd80d74a60858353d09ccec6b736d51167a9f6fa3bb2f3f7cfc4e14504f"
+          "from": "GDQFTFHFZ2EWXHC25XAXCTLAWVKXD3RQR3KFAVTUQNLSETMCGS3Y3GV7",
+          "to": "GATQWWR55TPOBNJIYKINJSLLEW5DYFLRJEVFHBZ4ONX5R7WCUPOEQVJW",
+          "ledger": 6367194,
+          "txHash": "4ec7d857f53d649a05a3d7749c1f374046ba1dd6985dc42aecc9948ede1cc1ce",
+          "vTilde": "209d4cd2587e32969b1121546f21150925bf32ec93afdc797d2082d0d84dc773"
         },
         {
-          "from": "GBMXQYCYCMDG2TNSJLBLGX3B7LPLYES534I4I6THWF7ETGEC2ZRKIPHE",
-          "to": "GAA55AYPVFZQ2LLKGID22RYDFJQJ3FFGR4VW3IVO4PJHCFN5TEZ264F2",
-          "ledger": 6272191,
-          "txHash": "4b2442fffaa14d43f47d8f3313fdcb56791492dea211be27b269dfe10d21fb47",
-          "vTilde": "1d1edac1650977fd7844fd9d341bf3225cbcb75230a39b5f368bdc0b34139766"
+          "from": "GB5XUSLH6UAGZQZM7W22KNDQO7354XHGXGGVOLTOUKOJMWZN574NITK6",
+          "to": "GBTRFO24NVJKYO2JZVPMDX54WJTBUZ7OBOXQKXWJPDPUL7G5ZKVD26GZ",
+          "ledger": 6367194,
+          "txHash": "af1575d3817faa319e6fbf91b23bc74d50381768c46586dbc3b221087efdb7f8",
+          "vTilde": "100dea672cb1ef6c1b382e7b15ab4a26b3d922aeece7f077ad20811980bc353c"
         },
         {
-          "from": "GAHXAU245IFHNNN2KZYPHK5FOXYPYPMYOOSWI6ID2YISA55I2R5AHK2Z",
-          "to": "GAXLHU4UYJ2E63VY5O6YLSMFNL2EXI3S3YQBENGLXNAFU7IHD4RRKULY",
-          "ledger": 6272191,
-          "txHash": "aa6935fb4d7f4bfe8fa89a37059c0f26cbf19e0e58ce55f9d0939f6a82a39d80",
-          "vTilde": "2884e040f2776d3819572aff4f1074f2d8489549e2ea21dc1207b460356c307b"
+          "from": "GBFZA75GKBDQWQB5ZUDWT56MOSPKW2KDHJOLZVP3BKQFUUZDGYHIAZIK",
+          "to": "GCDSXC2YAN2G3TCWTWQ4F5KB6AVPHRPS4O4LB7B5BJT2IH6NZM5T7PYT",
+          "ledger": 6367198,
+          "txHash": "d1f9c42a6828e22da42100b5204ae1b4475f5dded36b13f5b6e79fc0b774149e",
+          "vTilde": "2edb6fc934d25bdf948e11bb285de7dc80c162a7c4a0c31f0e81f7edea2fb3ca"
         },
         {
-          "from": "GBLHVXCTNNFKYL3ID5AX72D4AEZNVTT47ZUO5SXI74HWBFQ4F3RUDXM7",
-          "to": "GC5UGEZYM6MOJWKV2DIUHLUGRIUWMOORSHZUKPN3XZRYBUSM6CLNQZDP",
-          "ledger": 6272194,
-          "txHash": "407e32edf2894087a0c753da16f4b13ece6bd2bccb9833aad35237da9606ad85",
-          "vTilde": "301a21325a549b52790d52c43b964fad91cd4cee57c8a946acb8b3d01279acc1"
+          "from": "GBWBCCWL472O35NBEMFXROPFLULWRNB5FRT4W4ASY3ZM5OGCJ65GCHVU",
+          "to": "GASURYKVBWDTB3CQ4V72TMV75JJECVOCRVM2I2NBOGZTJ57K25WCA5WC",
+          "ledger": 6367198,
+          "txHash": "84e0659a777e18b500423cfd76cb0e6d44dae1189e7dd9be98a4f3b682cafa80",
+          "vTilde": "23fa85a38e9cd9badd0f358375046fb2e1a499bd3c5407dd333435c79c679cda"
         },
         {
-          "from": "GCO35ELBKIAABDOSR4RMMKUV7DJ6ZHBXADOKXSJDRXPN4A5AAX56YBVC",
-          "to": "GBXO73RV362IEM65CKNYVZW4G6FW2FG7S5KDIEZ4REGJTWUPA5L6LCZ4",
-          "ledger": 6272194,
-          "txHash": "8ffbf2b67038a1ba5b8080915da659a153e40d9fc573c4f14fe5ba26744bdd68",
-          "vTilde": "1b21b04dece22401d77d233c29f86761a5d934a99f1b7148ad8a9848c524d9a1"
+          "from": "GDQFTFHFZ2EWXHC25XAXCTLAWVKXD3RQR3KFAVTUQNLSETMCGS3Y3GV7",
+          "to": "GD5EJBIXTAHBAXJ4RPG2KLJTIQ66QDCDHTZL5C3G7D7A4QTJUNGY5RDH",
+          "ledger": 6367198,
+          "txHash": "03510aa38fc5a2fecd6e4d6de2b9397dcc387343944fc6f0f1a3af5abf7330b5",
+          "vTilde": "12dd50eee268f8556cc4c40ec11e5bd66c6f496e237b1941f9edd01b9da176a8"
         },
         {
-          "from": "GAHXAU245IFHNNN2KZYPHK5FOXYPYPMYOOSWI6ID2YISA55I2R5AHK2Z",
-          "to": "GA7Q4Q4DZM5ZZCXRMD5ALGLFZ664SWNXFHK3NVVD7E4K4NO5RHJPDE3B",
-          "ledger": 6272194,
-          "txHash": "79034b80985e2c6372e62fc7619823b8dba073ead401fbf2d79134f8623124d2",
-          "vTilde": "2d4fd148e4020409b37910bdc46f9ae92918294727a92d4091d27455d360ff0a"
+          "from": "GBQHW5DXAVITVMAP3ZJ43M7WJXHYDGRY7WJTM4EN4MG5OJNDZNVE47XR",
+          "to": "GCVNRXASRMBJOXKM7QJO4UWYJR7AMNPRN4YGTS2A55HESMJRFKDS7API",
+          "ledger": 6367198,
+          "txHash": "c32d9ae7da03248cb55c0651ee37ef4099bf7899318bc5958ac1dcb2f0907a5d",
+          "vTilde": "0dee0b7776b47b6b3706fccc09f8b2dfa782b729a61b626864605b6c382422fc"
         },
         {
-          "from": "GBMXQYCYCMDG2TNSJLBLGX3B7LPLYES534I4I6THWF7ETGEC2ZRKIPHE",
-          "to": "GB4DTDE2TTIVKBSHGHR6QRTPKOBUKXBI2HWNZKXWGBQMKEYKBNCS4G57",
-          "ledger": 6272194,
-          "txHash": "84f897b3db9d957f2aa278fe9d28c20c51842a277751b28e8bc16bf7419a736f",
-          "vTilde": "19cec1be4c58c91bda497a74a39ae17330d69e3089ecb6eaebfea268589cbfad"
+          "from": "GB5XUSLH6UAGZQZM7W22KNDQO7354XHGXGGVOLTOUKOJMWZN574NITK6",
+          "to": "GDCY3FPL4M363G6BBWYCNNEUSEK63K56E4TMRVOTON5WGQ4SGGSFDE5N",
+          "ledger": 6367199,
+          "txHash": "caca81adb70b7979cd6898b6430358672c871c9dd3a09f4d6d614492771a8c3b",
+          "vTilde": "2539c18610aadc590291f78475c10d778fedea918b329e9f8bc9053bcc4c20be"
         },
         {
-          "from": "GDLCAMALAZT5GYXSP2Y5NP2XGWDOVFOGYGOUKN3ISVWP7SS6Y4SU5DSC",
-          "to": "GCX2U3AFMD2XFXY2QMNSFQIRQXWEAC75Q7WURWAIA3WOQCQJEL3LWMO5",
-          "ledger": 6272194,
-          "txHash": "284f17be4adbe74c4ec9209445fce4eedb6712b3f7a12c440a09ee9edfcd044f",
-          "vTilde": "1f8f536a8155e002d860d6374454529a00fb565705037df3370a5c27733b1778"
+          "from": "GBQHW5DXAVITVMAP3ZJ43M7WJXHYDGRY7WJTM4EN4MG5OJNDZNVE47XR",
+          "to": "GCNPDECGFX6DEOKKIRIRZI5ESG6WYJYFLQ6JBQKUJUG4YMD42YGZ3OKI",
+          "ledger": 6367200,
+          "txHash": "36b09346cf7fc0666d0cae9f1a7b0a69ba008cdad1414c1bd9c7181698f91c41",
+          "vTilde": "0cafbe0461fc3f21e5aa819544e79810f2c13d0252ecfd7599b7b31f7e4c253e"
         }
       ],
-      "readAt": "2026-12-16T01:30:50.659Z",
+      "readAt": "2026-12-21T13:28:07.112Z",
       "readFrom": "https://soroban-testnet.stellar.org"
     }
   },
