@@ -1,0 +1,7 @@
+{
+  "note": "PUBLISHED DELIBERATELY. secret_r_R is the DONOR's key, not the funder's. Publishing it makes everyone the donor for this demonstration round. It reveals nothing about individual amounts and nothing about the funder. A real donor keeps r_R private.",
+  "p_r_x": "0x078dbe83a4a123e5132f74e007d62de5fa09054ab2b376838fa3a065944e0261",
+  "p_r_y": "0x040f5f880be2ad4ab5b702f90b6c3c90358c63c56cf288b7ec1e3aa12ec78101",
+  "nu": "0x0004c41de4fd1e6eefc9623f91fa68d665dbd7f2838c5c936a11643c6b7aa7b6",
+  "secret_r_R": "0x006c2640688418b6bca8380814d1771277602a7fd4b5c6aa0d2f37440042f1d3"
+}
